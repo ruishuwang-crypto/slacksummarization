@@ -1,0 +1,148 @@
+Example Output from Slack Summarization Agent
+==============================================
+
+This is an example of what the agent output looks like when processing a channel.
+
+$ python3 agent.py
+
+Initializing Slack Summarization Agent...
+Testing Slack API connection...
+✓ Successfully connected to Slack
+
+Processing 2 channel(s)...
+Time range: Last 24 hours
+Max messages per channel: 1000
+
+Processing channel: general
+  Retrieving messages from #general...
+  Retrieved 45 message(s)
+  Generating summary...
+
+================================================================================
+SLACK CHANNEL SUMMARY: #general
+================================================================================
+
+Time Range: Last 24 hours
+From: 2024-01-15 09:00:00
+To:   2024-01-16 09:00:00
+
+Total Messages: 45
+Participants: 8
+
+--------------------------------------------------------------------------------
+KEY TOPICS DISCUSSED:
+--------------------------------------------------------------------------------
+project, release, deployment, testing, feature, backend, database, migration, performance, monitoring
+
+--------------------------------------------------------------------------------
+DECISIONS MADE (3):
+--------------------------------------------------------------------------------
+1. [2024-01-15 14:30:22] @john.doe:
+   We've decided to go with option B for the database migration. It's more maintainable long-term.
+
+2. [2024-01-15 16:45:10] @jane.smith:
+   Approved the new feature for release next week. QA has signed off.
+
+3. [2024-01-15 18:20:00] @bob.wilson:
+   Agreed to use Docker for the new microservice deployment
+
+--------------------------------------------------------------------------------
+ACTION ITEMS (5):
+--------------------------------------------------------------------------------
+1. [2024-01-15 15:20:30] @alice.johnson:
+   I will update the documentation by end of day
+
+2. [2024-01-15 17:00:00] @bob.wilson:
+   Need to review the pull request before deployment tomorrow
+
+3. [2024-01-15 17:30:15] @charlie.brown:
+   I'll set up the monitoring dashboard this afternoon
+
+4. [2024-01-15 19:00:00] @david.lee:
+   Going to write unit tests for the new API endpoints
+
+5. [2024-01-15 20:15:00] @emma.white:
+   Will schedule a demo meeting for Friday
+
+--------------------------------------------------------------------------------
+QUESTIONS RAISED (4):
+--------------------------------------------------------------------------------
+1. [2024-01-15 13:45:00] @alice.johnson:
+   How do we handle backwards compatibility with the old API?
+
+2. [2024-01-15 15:00:00] @charlie.brown:
+   What's the timeline for the beta release?
+
+3. [2024-01-15 16:30:00] @david.lee:
+   Should we enable feature flags for this release?
+
+4. [2024-01-15 19:45:00] @frank.garcia:
+   Who will be on-call for the deployment?
+
+--------------------------------------------------------------------------------
+ACTIVE THREADS (3):
+--------------------------------------------------------------------------------
+1. [2024-01-15 14:00:00] @john.doe (12 replies):
+   We need to discuss the database schema changes for the new feature...
+
+2. [2024-01-15 16:00:00] @jane.smith (8 replies):
+   Performance testing results are in. Let's review...
+
+3. [2024-01-15 18:00:00] @bob.wilson (5 replies):
+   Quick sync on deployment strategy?
+
+================================================================================
+END OF SUMMARY
+================================================================================
+
+
+Processing channel: random
+  Retrieving messages from #random...
+  Retrieved 12 message(s)
+  Generating summary...
+
+================================================================================
+SLACK CHANNEL SUMMARY: #random
+================================================================================
+
+Time Range: Last 24 hours
+From: 2024-01-15 09:00:00
+To:   2024-01-16 09:00:00
+
+Total Messages: 12
+Participants: 6
+
+--------------------------------------------------------------------------------
+KEY TOPICS DISCUSSED:
+--------------------------------------------------------------------------------
+coffee, lunch, weekend, plans, game, meeting
+
+--------------------------------------------------------------------------------
+DECISIONS MADE (1):
+--------------------------------------------------------------------------------
+1. [2024-01-15 12:00:00] @alice.johnson:
+   Let's go with the Italian place for team lunch
+
+--------------------------------------------------------------------------------
+ACTION ITEMS (0):
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+QUESTIONS RAISED (2):
+--------------------------------------------------------------------------------
+1. [2024-01-15 11:30:00] @bob.wilson:
+   Anyone up for coffee at 3pm?
+
+2. [2024-01-15 15:00:00] @charlie.brown:
+   What are your weekend plans?
+
+--------------------------------------------------------------------------------
+ACTIVE THREADS (0):
+--------------------------------------------------------------------------------
+
+================================================================================
+END OF SUMMARY
+================================================================================
+
+
+Summarization complete!
